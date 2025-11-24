@@ -247,6 +247,7 @@ export default function Home() {
 
       {/* Navigation */}
       <Navigation />
+<<<<<<< HEAD
       <div className="relative h-[120vh] w-full overflow-hidden">
 
         {/* Hero Content */}
@@ -282,6 +283,20 @@ export default function Home() {
 
            
             <RotatingText 
+=======
+      <div className=" h-[120vh] w-full overflow-hidden lg:mb-0 mb-10">
+        {/* Hero Content */}
+        <div className=" z-20 lg:mt-0 mt-60 lg:flex items-center justify-between h-full px-6 md:px-20">
+          {/* Text Section Left */}
+          <div className="flex-1 text-left">
+            <h2
+              className="leading-tight mb-4"
+              style={{ fontSize: "clamp(2.5rem, 4vw, 4rem)" }}
+            >
+              Innovative solutions for
+            </h2>
+            <RotatingText
+>>>>>>> a7c27d769fb8d2351305393a577b5987f6ceab46
               texts={[
                 "IOS/Android App Development",
                 "Website Development",
@@ -289,18 +304,28 @@ export default function Home() {
                 "Graphic Designing",
                 "Content Writing",
               ]}
+<<<<<<< HEAD
               fontSize="clamp(2.7rem, 4.5vw, 5rem)"
            
             />
              </div>
+=======
+              fontSize="clamp(2.7rem, 5vw, 5rem)"
+            />
+>>>>>>> a7c27d769fb8d2351305393a577b5987f6ceab46
           </div>
 
           {/* Right placeholder for spacing */}
           <div className="flex-1 z-50 inset-0">
             <LogoAnimation />
           </div>
+<<<<<<< HEAD
         </div> 
       </div> 
+=======
+        </div>
+      </div>
+>>>>>>> a7c27d769fb8d2351305393a577b5987f6ceab46
 
 
 

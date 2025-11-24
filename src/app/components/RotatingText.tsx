@@ -27,7 +27,11 @@ export default function RotatingText({
       <AnimatePresence mode="wait">
         <motion.div
           key={index}
+<<<<<<< HEAD
           className="flex flex-wrap justify-left sm:justify-start text-center sm:text-left ml-10"
+=======
+          className="flex flex-wrap justify-left sm:justify-start text-center sm:text-left"
+>>>>>>> a7c27d769fb8d2351305393a577b5987f6ceab46
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
